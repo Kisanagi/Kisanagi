@@ -8,8 +8,8 @@
 
 <div align="center">
   <a href="https://github.com/Kisanagi">GitHub</a> ·
-  <a href="https://linkedin.com/in/USERNAME-KAMU">LinkedIn</a> ·
-  <a href="mailto:emailkamu@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/whyrmdhani">LinkedIn</a> ·
+  <a href="mailto:careerwahyuramadhani@gmail.com">Email</a> ·
   <a href="https://si-ilab.up.railway.app/">SI-iLab Live</a> ·
   <a href="https://github.com/Kisanagi/SkenaStudio">SkenaStudio</a>
 </div>
